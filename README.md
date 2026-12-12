@@ -4,18 +4,8 @@
 
 # Funniest Loading Screen Tip for Real Life Wins
 
-> Tip: Save before big conversations. Autosave is off, and respawning in this apartment takes six to eight business days.
+Tip: Save before big conversations. Autosave is off, and respawning in this apartment takes six to eight business days.
 
-## Run
+Run: `OUTPUT_DIR=/tmp/out python3 main.py`
 
-```sh
-python3 main.py
-```
-
-This writes the line to `/output/entry.txt`. Set `OUTPUT_DIR` to write it elsewhere, for example:
-
-```sh
-OUTPUT_DIR=/tmp/loading-tip-out python3 main.py
-```
-
-Verified: 119 characters, one line, sha256 of `entry.txt` is `271ac9f0f18421d55e47238370dafde770d095cda98bcc385c9c18b750f89eb8`.
+119 characters · sha256 `271ac9f0f18421d55e47238370dafde770d095cda98bcc385c9c18b750f89eb8`
